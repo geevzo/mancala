@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <!-- website title -->
+  <title> Mancala</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1> Mancala Game </h1>
+
+    <div id="gameBoard"></div>
+    <h3 id="turnIndicator">Player 1's Turn</h3>
+    <button id="resetButton">Reset Game</button>
+
+    <script src="script.js"></script>
+
+    <div class="rules">
+        <h2> How to Play </h2>
+        <p> Mancala is a two-player turn-based game where players move stones counterclockwise.</p>
+        <p> Each player has 6 pits and 1 store. The goal is to collect more stones in your store than your opponent.</p>
+        <p> On your turn, choose a pit from the highlighted pits containing stones.</p>
+        <ul>
+            <li>If your last stone lands in your storing pit, you get an extra turn.</li>
+            <li>If your last stone lands in an empty pit on your side, you capture that stone and any stones in the opposite pit.</li>
+        </ul>
+        <p> The game ends when one side of the pits is empty (top or bottom)</p>
+    </div>
+
+    
+    <script src="script.js"></script>
+
+</body>
+
+</html>
